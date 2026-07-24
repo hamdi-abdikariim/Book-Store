@@ -28,7 +28,7 @@ export default function Hero() {
               <button className="bg-primary text-white px-7 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
                 Browse Books
               </button>
-
+              
               <button className="border-2 border-primary text-primary px-7 py-3 rounded-lg font-semibold hover:bg-primary hover:text-white transition">
                 Get Started
               </button>
